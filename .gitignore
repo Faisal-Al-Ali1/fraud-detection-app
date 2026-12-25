@@ -3,7 +3,8 @@ __pycache__/
 .venv/
 venv/
 env/
-.streamlit/
+.streamlit/*
+!.streamlit/config.toml
 .ipynb_checkpoints/
 .DS_Store
 Thumbs.db
